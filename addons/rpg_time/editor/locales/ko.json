@@ -110,5 +110,7 @@
   "Create day periods before saving.": "저장하기 전에 시간대를 만드세요.",
   "This profile uses Paid features. Open it in the Paid edition.": "유료 기능을 사용하는 프로필입니다. 유료 에디션에서 여세요.",
   "Switch language": "언어 변경",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "언어는 이 애드온에만 적용됩니다. 저장된 이름과 게임 언어는 바뀌지 않습니다."
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "언어는 이 애드온에만 적용됩니다. 저장된 이름과 게임 언어는 바뀌지 않습니다.",
+  "Quick day lengths": "하루 길이 빠른 선택",
+  "%d min": "%d분"
 }

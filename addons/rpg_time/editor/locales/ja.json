@@ -110,5 +110,7 @@
   "Create day periods before saving.": "保存前に時間帯を作成してください。",
   "This profile uses Paid features. Open it in the Paid edition.": "このプロファイルは有料機能を使っています。有料版で開いてください。",
   "Switch language": "言語を切り替え",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "このアドオンの表示言語だけを変更します。保存済みの名前やゲームの言語は変わりません。"
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "このアドオンの表示言語だけを変更します。保存済みの名前やゲームの言語は変わりません。",
+  "Quick day lengths": "1日の長さをすばやく設定",
+  "%d min": "%d分"
 }

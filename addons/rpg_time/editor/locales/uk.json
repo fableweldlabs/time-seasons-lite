@@ -110,5 +110,7 @@
   "Create day periods before saving.": "Створіть періоди доби перед збереженням.",
   "This profile uses Paid features. Open it in the Paid edition.": "Цей профіль використовує платні функції. Відкрийте його у платній редакції.",
   "Switch language": "Змінити мову",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "Мова стосується лише цього додатка. Збережені назви та мова гри не зміняться."
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "Мова стосується лише цього додатка. Збережені назви та мова гри не зміняться.",
+  "Quick day lengths": "Швидкий вибір тривалості дня",
+  "%d min": "%d хв"
 }

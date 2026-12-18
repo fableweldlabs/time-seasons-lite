@@ -110,5 +110,7 @@
   "Create day periods before saving.": "Crea los períodos del día antes de guardar.",
   "This profile uses Paid features. Open it in the Paid edition.": "Este perfil usa funciones de pago. Ábrelo en la edición de pago.",
   "Switch language": "Cambiar idioma",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "El idioma solo afecta a este complemento. Los nombres guardados y el idioma del juego no cambian."
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "El idioma solo afecta a este complemento. Los nombres guardados y el idioma del juego no cambian.",
+  "Quick day lengths": "Duraciones rápidas del día",
+  "%d min": "%d min"
 }

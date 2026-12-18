@@ -110,5 +110,7 @@
   "Create day periods before saving.": "儲存前請建立時段。",
   "This profile uses Paid features. Open it in the Paid edition.": "此設定檔使用付費功能。請以付費版開啟。",
   "Switch language": "切換語言",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "語言設定僅套用至此外掛。已儲存的名稱與遊戲語言不變。"
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "語言設定僅套用至此外掛。已儲存的名稱與遊戲語言不變。",
+  "Quick day lengths": "快速選擇一天的長度",
+  "%d min": "%d 分鐘"
 }

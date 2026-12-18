@@ -1,3 +1,7 @@
+# 2.4.0
+
+Adds Russian, Italian, Indonesian and Vietnamese: sixteen languages in the dock, appearance controls and quick starts. The dock opens in your Godot editor language when it is supported; a language you already chose is kept. Profiles, saves and the runtime API are unchanged.
+
 # 2.3.0
 
 

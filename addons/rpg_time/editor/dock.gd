@@ -32,7 +32,7 @@ var details: VBoxContainer
 func _ready() -> void:
 	call_deferred("_fw_install_appearance")
 	if Engine.is_editor_hint():
-		L.set_locale(str(EditorInterface.get_editor_settings().get_project_metadata("fableweld_time","language","en")),false)
+		L.set_locale(str(EditorInterface.get_editor_settings().get_project_metadata("fableweld_time","language",L.match_locale(TranslationServer.get_tool_locale()))),false)
 	custom_minimum_size = Vector2(290,320)
 	size_flags_vertical = Control.SIZE_EXPAND_FILL
 	theme = UI.theme()
@@ -145,6 +145,9 @@ func setup_page() -> void:
 		number(col,pair[0],pair[1],pair[2])
 	number(start,"speed","Real seconds in one game day",1000000000,0,0.1)
 	UI.text(start,"For example, 600 makes a day last 10 minutes. Use 0 to keep time still.",12,UI.MUTED)
+	UI.text(start,"Quick day lengths",12,UI.MUTED)
+	var lengths := flow(start)
+	for minutes in [5,10,20,60]: length_button(lengths,minutes)
 	var paused := CheckBox.new()
 	L.bind_text(paused,"Start with the clock paused")
 	start.add_child(paused)
@@ -169,6 +172,11 @@ func setup_page() -> void:
 	UI.button(actions,"New world",func(): ask_discard(func(): model.new_profile()))
 	UI.button(actions,"Revert edits",refresh)
 	UI.text(details,"Keep your settings and generated scenes outside the add-on folder so updates leave them safe.",12,UI.MUTED)
+
+## Fills in the day length only. Nothing changes until Apply these settings is pressed.
+func length_button(parent: Node, minutes: int) -> void:
+	var shortcut := UI.button(parent,"%d min" % minutes,func(): fields.speed.value = minutes*60)
+	shortcut.text = L.message("%d min" % minutes)
 
 func period_page() -> void:
 	var box := page("Day rhythm")
