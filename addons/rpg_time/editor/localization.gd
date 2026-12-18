@@ -1,12 +1,25 @@
 @tool
 extends RefCounted
 ## Editor-only dictionaries. No global TranslationServer or game settings changes.
-const CODES = ["en", "es", "pt_BR", "zh_CN", "ja", "fr", "de", "pl", "ko", "zh_TW", "tr", "uk"]
-const NAMES = ["English", "Español", "Português (Brasil)", "简体中文", "日本語", "Français", "Deutsch", "Polski", "한국어", "繁體中文", "Türkçe", "Українська"]
+const CODES = ["en", "es", "pt_BR", "zh_CN", "ja", "fr", "de", "pl", "ko", "zh_TW", "tr", "uk", "ru", "it", "id", "vi"]
+const NAMES = ["English", "Español", "Português (Brasil)", "简体中文", "日本語", "Français", "Deutsch", "Polski", "한국어", "繁體中文", "Türkçe", "Українська", "Русский", "Italiano", "Bahasa Indonesia", "Tiếng Việt"]
 static var selected: String = ""
 static var catalog: Dictionary = {}
 ## Rebuilt only on a locale change, not on every status message.
 static var message_patterns: Array[Dictionary] = []
+
+## Closest supported language for a Godot or system locale such as "es_AR" or "zh_Hant_TW".
+static func match_locale(code: String) -> String:
+	var value := code.replace("-", "_")
+	if value in CODES: return value
+	var parts := value.split("_")
+	if parts[0] == "zh":
+		for part in parts:
+			if part in ["Hant", "TW", "HK", "MO"]: return "zh_TW"
+		return "zh_CN"
+	if parts[0] == "pt": return "pt_BR"
+	if parts[0] == "in": return "id"
+	return parts[0] if parts[0] in CODES else "en"
 
 static func locale() -> String:
 	if selected.is_empty():

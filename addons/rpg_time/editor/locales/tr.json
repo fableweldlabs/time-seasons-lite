@@ -110,5 +110,7 @@
   "Create day periods before saving.": "Kaydetmeden önce gün dönemlerini oluştur.",
   "This profile uses Paid features. Open it in the Paid edition.": "Bu profil ücretli özellikler kullanıyor. Ücretli sürümde aç.",
   "Switch language": "Dili değiştir",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "Dil yalnızca bu eklentiye uygulanır. Kayıtlı adlar ve oyun dili değişmez."
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "Dil yalnızca bu eklentiye uygulanır. Kayıtlı adlar ve oyun dili değişmez.",
+  "Quick day lengths": "Hızlı gün uzunlukları",
+  "%d min": "%d dk"
 }

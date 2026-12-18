@@ -110,5 +110,7 @@
   "Create day periods before saving.": "Vor dem Speichern Tagesabschnitte erstellen.",
   "This profile uses Paid features. Open it in the Paid edition.": "Dieses Profil nutzt kostenpflichtige Funktionen. In der kostenpflichtigen Edition öffnen.",
   "Switch language": "Sprache wechseln",
-  "Language applies to this addon only. Your saved names and game language stay unchanged.": "Die Sprache gilt nur für dieses Addon. Gespeicherte Namen und Spielsprache bleiben unverändert."
+  "Language applies to this addon only. Your saved names and game language stay unchanged.": "Die Sprache gilt nur für dieses Addon. Gespeicherte Namen und Spielsprache bleiben unverändert.",
+  "Quick day lengths": "Schnellauswahl Tageslänge",
+  "%d min": "%d Min."
 }

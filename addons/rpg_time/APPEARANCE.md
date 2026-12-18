@@ -93,3 +93,35 @@ Görünümü değiştirmek oluşturduğunuz adları çevirmez ve oyunun dilini d
 Виберіть розмір тексту 100%, 125% або 150%. Знайти дію виконує пошук серед доступних кнопок. Вибір результату лише переміщує фокус клавіатури й не виконує дію. Натисніть Esc, щоб закрити пошук.
 
 Зміна вигляду не перекладає створені вами назви й не змінює мову гри. Наявні функції та формати збережень залишаються доступними.
+
+## Внешний вид и навигация (ru)
+
+Выберите светлую тему для яркого освещения или тёмную для слабого. Fableweld и «Золотая» — дополнительные стили. Выбор сохраняется отдельно от сохранений игры.
+
+Выберите размер текста 100 %, 125 % или 150 %. «Найти действие» просматривает доступные кнопки. Выбор результата переносит фокус клавиатуры, но не выполняет действие. Нажмите Esc, чтобы закрыть поиск.
+
+Смена внешнего вида не переводит созданные вами названия и не меняет язык игры. Существующие функции и форматы сохранений остаются доступными.
+
+## Aspetto e navigazione (it)
+
+Scegli Chiaro per un ambiente luminoso o Scuro per un ambiente con poca luce. Fableweld e Oro sono stili facoltativi. La scelta viene salvata separatamente dalle partite.
+
+Scegli una dimensione del testo del 100%, 125% o 150%. Trova azione cerca tra i pulsanti disponibili. Selezionando un risultato si sposta il focus della tastiera senza eseguire l'azione. Premi Esc per chiudere la ricerca.
+
+Cambiare aspetto non traduce i nomi creati da te e non cambia la lingua del gioco. Le funzioni e i formati di salvataggio esistenti restano disponibili.
+
+## Tampilan dan navigasi (id)
+
+Pilih Terang untuk ruang yang terang atau Gelap untuk ruang yang redup. Fableweld dan Emas adalah gaya opsional. Pilihanmu disimpan terpisah dari simpanan game.
+
+Pilih ukuran teks 100%, 125%, atau 150%. Cari aksi menelusuri tombol yang tersedia. Memilih hasil akan memindahkan fokus keyboard tanpa menjalankan aksi. Tekan Esc untuk menutup pencarian.
+
+Mengubah tampilan tidak menerjemahkan nama yang kamu buat dan tidak mengubah bahasa game. Fitur dan format simpanan yang ada tetap tersedia.
+
+## Giao diện và điều hướng (vi)
+
+Chọn Sáng cho không gian nhiều ánh sáng hoặc Tối cho không gian thiếu sáng. Fableweld và Vàng là các kiểu tùy chọn. Lựa chọn của bạn được lưu riêng với bản lưu trò chơi.
+
+Chọn cỡ chữ 100%, 125% hoặc 150%. Tìm thao tác sẽ tìm trong các nút hiện có. Chọn một kết quả sẽ chuyển tiêu điểm bàn phím đến nút đó mà không thực hiện thao tác. Nhấn Esc để đóng phần tìm kiếm.
+
+Thay đổi giao diện không dịch các tên do bạn đặt và không đổi ngôn ngữ của trò chơi. Các tính năng và định dạng bản lưu hiện có vẫn giữ nguyên.

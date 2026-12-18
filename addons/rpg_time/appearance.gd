@@ -2,7 +2,7 @@
 extends Node
 ## Fableweld-owned UI presentation only. Does not change game data or global translation.
 const IDS=["light","dark","fableweld","gold"]
-const CODES=["en","es","pt_BR","zh_CN","ja","fr","de","pl","ko","zh_TW","tr","uk"]
+const CODES=["en","es","pt_BR","zh_CN","ja","fr","de","pl","ko","zh_TW","tr","uk","ru","it","id","vi"]
 const WORDS={
  "en":["Appearance","Light","Dark","Fableweld","Gold","Text size","Find action","Search current actions","Focus action","Close"],
  "es":["Apariencia","Claro","Oscuro","Fableweld","Dorado","Tamaño del texto","Buscar acción","Buscar acciones actuales","Enfocar acción","Cerrar"],
@@ -15,7 +15,11 @@ const WORDS={
  "ko":["모양","라이트","다크","Fableweld","골드","글자 크기","동작 찾기","현재 동작 검색","동작에 초점 맞추기","닫기"],
  "zh_TW":["外觀","淺色","深色","Fableweld","金色","文字大小","尋找操作","搜尋目前操作","聚焦操作","關閉"],
  "tr":["Görünüm","Açık","Koyu","Fableweld","Altın","Metin boyutu","Eylem bul","Geçerli eylemleri ara","Eyleme odaklan","Kapat"],
- "uk":["Вигляд","Світла","Темна","Fableweld","Золота","Розмір тексту","Знайти дію","Пошук поточних дій","Фокус на дію","Закрити"]}
+ "uk":["Вигляд","Світла","Темна","Fableweld","Золота","Розмір тексту","Знайти дію","Пошук поточних дій","Фокус на дію","Закрити"],
+ "ru":["Внешний вид","Светлая","Тёмная","Fableweld","Золотая","Размер текста","Найти действие","Поиск текущих действий","Фокус на действие","Закрыть"],
+ "it":["Aspetto","Chiaro","Scuro","Fableweld","Oro","Dimensione testo","Trova azione","Cerca azioni attuali","Metti a fuoco l'azione","Chiudi"],
+ "id":["Tampilan","Terang","Gelap","Fableweld","Emas","Ukuran teks","Cari aksi","Cari aksi saat ini","Fokuskan aksi","Tutup"],
+ "vi":["Giao diện","Sáng","Tối","Fableweld","Vàng","Cỡ chữ","Tìm thao tác","Tìm thao tác hiện tại","Tập trung thao tác","Đóng"]}
 const PALETTES={
  "light":["f8fafc","ffffff","f1f5f9","17202e","475569","94a3b8","1d4ed8","b91c1c","166534","dbeafe"],
  "dark":["14171c","1e232b","292f39","eef2f6","b3bfce","64748b","93c5fd","fca5a5","86efac","263e5b"],
@@ -198,7 +202,7 @@ func _read_locale()->String:
    var value=host.get(property_name)
    if value is String and value.replace("-","_") in CODES:return value
  for child in host.find_children("*","OptionButton",true,false):
-  if child.item_count==12 and child.get_item_text(0)=="English":return CODES[maxi(child.selected,0)]
+  if child.item_count==CODES.size() and child.get_item_text(0)=="English":return CODES[maxi(child.selected,0)]
  return "en"
 
 func _locale_option_selected(_index:int)->void:call_deferred("_refresh_locale")

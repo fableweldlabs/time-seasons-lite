@@ -1,17 +1,17 @@
 {
   "product": "Time & Seasons Lite",
   "brand": "Fableweld Labs",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "rights_holder": "Gordon Hinchen",
   "license": "MIT",
   "engine_test_target": "4.7.2.stable.official.ed1daf0bf",
   "distribution": "Public MIT addon source and supporting documentation; optional editable/native game downloads are separate on itch.io.",
-  "canonical_addon_sha256": "ee919d971f40c965fb8fcbcf991fd46d30578ca7c2cef94c29e531d9ee943fa0",
+  "canonical_addon_sha256": "05eb62fcb112d1e4be61bb902eaa13e113a6e8af48034afe8a01ec1d32601309",
   "files": [
     {
       "path": "addons/rpg_time/APPEARANCE.md",
-      "bytes": 7500,
-      "sha256": "b7b15c1212617273fb1519b6616939fbebbc9500f0cf20123db46068fa0f77ba"
+      "bytes": 10303,
+      "sha256": "d437676266ce58b91c20646f8549eb5575e7956ba03b0972905494808b51b55f"
     },
     {
       "path": "addons/rpg_time/LICENSE",
@@ -25,8 +25,8 @@
     },
     {
       "path": "addons/rpg_time/README.md",
-      "bytes": 3959,
-      "sha256": "26476ffd15069c7bc3e2b7c7ae9f63e276c22a79e5ac9dd999d0baf9c1a81120"
+      "bytes": 4622,
+      "sha256": "36710462de65759961d5d208f28b17375b2ad23ab5f87e4d16000e86973f6e96"
     },
     {
       "path": "addons/rpg_time/RELEASE-2.1.0.md",
@@ -40,13 +40,13 @@
     },
     {
       "path": "addons/rpg_time/UPDATE-NOTES.md",
-      "bytes": 898,
-      "sha256": "75c3a67d4da3987c1a6736c88dffdf585221dac05940a671af0d993247a7d5f3"
+      "bytes": 1502,
+      "sha256": "2d9fcc3ed7bc5f51e2df16e913be7eb766a54d1e95e09333d4e8653c57c1f140"
     },
     {
       "path": "addons/rpg_time/appearance.gd",
-      "bytes": 23332,
-      "sha256": "cb6f97d9292f4aa8934dff1628e3a822a77c7a3b75d5a9c8df6e6acb41cd573d"
+      "bytes": 24035,
+      "sha256": "81390e869b1a1dbc1ecb73b00943bc706f7ba4ff573a901920014b9b1020f5a5"
     },
     {
       "path": "addons/rpg_time/appearance.gd.uid",
@@ -124,6 +124,16 @@
       "sha256": "7d0b2c3f3ee6c4d1529c0c42b4e56f9e51af3316cae0e690ee5e08468895bdd6"
     },
     {
+      "path": "addons/rpg_time/docs/QUICKSTART.id.md",
+      "bytes": 1365,
+      "sha256": "68e0e1c9c332c10fb53eefecff806960032e6b48fae8ba910c763360ab87b7ef"
+    },
+    {
+      "path": "addons/rpg_time/docs/QUICKSTART.it.md",
+      "bytes": 1420,
+      "sha256": "7c1a862f6824016d84500ebd17dfee66d470ac283ef2ce85c41a0a3e172e26c2"
+    },
+    {
       "path": "addons/rpg_time/docs/QUICKSTART.ja.md",
       "bytes": 1925,
       "sha256": "5cfb90fe7231aa8695894def496156feedaecb2989fe01e11aacc6f1d1beae82"
@@ -144,6 +154,11 @@
       "sha256": "6ad40de2f8ece94c43cbfeeae8e8479b5fed52fac5836de92db4a00e16beefb5"
     },
     {
+      "path": "addons/rpg_time/docs/QUICKSTART.ru.md",
+      "bytes": 2189,
+      "sha256": "8964bf95af57afa8653e8172993e7e3aaaaafe846bf340d6c5a6278c06fb4069"
+    },
+    {
       "path": "addons/rpg_time/docs/QUICKSTART.tr.md",
       "bytes": 1704,
       "sha256": "1a2f74efb36a5412e5ec2859c043634668070403b87e21e1e5c403e4a6d9d68d"
@@ -152,6 +167,11 @@
       "path": "addons/rpg_time/docs/QUICKSTART.uk.md",
       "bytes": 2680,
       "sha256": "d2080ec2fd35aff2629a2fb742f21648dd8fde2ac2f40dba54c4924d84c32b34"
+    },
+    {
+      "path": "addons/rpg_time/docs/QUICKSTART.vi.md",
+      "bytes": 1675,
+      "sha256": "aa93e4938e7d695498b8abea197a798a11250d7222d2572fda97fe346df2ac86"
     },
     {
       "path": "addons/rpg_time/docs/QUICKSTART.zh_CN.md",
@@ -165,8 +185,8 @@
     },
     {
       "path": "addons/rpg_time/docs/README.md",
-      "bytes": 270,
-      "sha256": "da596bef228c733d182cbc916f80f912840095e8f2ba6ef0d81ec3dc1a6a0ccb"
+      "bytes": 271,
+      "sha256": "9af4d2912e6965f8cd170529334122daab7a4374fdf3d9b7116fc4ef7bc0003c"
     },
     {
       "path": "addons/rpg_time/docs/UPDATING.md",
@@ -195,8 +215,8 @@
     },
     {
       "path": "addons/rpg_time/editor/dock.gd",
-      "bytes": 19744,
-      "sha256": "e4bf0f4c06409f4e26b42d26f86ed08f20cdd64e6bbc0bbb9ba49a07aa425835"
+      "bytes": 20222,
+      "sha256": "5568cd7af51522df4d7f751792117daeb82b26b572fc65d39972fbf24cc57c35"
     },
     {
       "path": "addons/rpg_time/editor/dock.gd.uid",
@@ -210,63 +230,83 @@
     },
     {
       "path": "addons/rpg_time/editor/locales/de.json",
-      "bytes": 9389,
-      "sha256": "22a6529c6d643d28d0491dc8c46b319d641c1c324a3f26bdbe63e90b7fa28d3a"
+      "bytes": 9467,
+      "sha256": "3e9672de2cff0faf53caac3efcba382f90b8da53b801a8c2970924c2176e764e"
     },
     {
       "path": "addons/rpg_time/editor/locales/es.json",
-      "bytes": 8959,
-      "sha256": "2a7402311bb4c4f667d08be55ecc3804b88520f6b618a6930070145832d69926"
+      "bytes": 9038,
+      "sha256": "553f37451b14633d93b88d013ba8aa4cfc363e18b6a0cdb2da5fadbed976ea67"
     },
     {
       "path": "addons/rpg_time/editor/locales/fr.json",
-      "bytes": 9514,
-      "sha256": "ee6bfb314ab5a84883b50a011218c0afbd4d8eb8b493f530824599491652bb2d"
+      "bytes": 9592,
+      "sha256": "328891c2d4c45a6a1874491595a7296f1eb67e1585cf49a893d4ef700585c3ee"
+    },
+    {
+      "path": "addons/rpg_time/editor/locales/id.json",
+      "bytes": 8887,
+      "sha256": "e59904db338fc6903a7eddfaed446084e8244ff4a3011a4c35fcaea1bdd35290"
+    },
+    {
+      "path": "addons/rpg_time/editor/locales/it.json",
+      "bytes": 9499,
+      "sha256": "37d7dfe2806d59e71f38f59b5063f97daf80c7ca4f9838137d9d2692a2831f83"
     },
     {
       "path": "addons/rpg_time/editor/locales/ja.json",
-      "bytes": 10297,
-      "sha256": "8a39bdd92f2b5f8e7f9a4925814aed1bf86750159a94b0f8f85510f24d605712"
+      "bytes": 10381,
+      "sha256": "8342e50c82440dd72004d8b37a12fae739964829416ff99021e744954833402c"
     },
     {
       "path": "addons/rpg_time/editor/locales/ko.json",
-      "bytes": 9764,
-      "sha256": "f3b6007ea46e2b2999ec30b67484fab48e97d5b7eb19b99ba3fac7937504b3f0"
+      "bytes": 9841,
+      "sha256": "4fc7d5fcd578628f4d76d59a02c6941de2749d95826263bf30bdbac5f284a4a6"
     },
     {
       "path": "addons/rpg_time/editor/locales/pl.json",
-      "bytes": 9021,
-      "sha256": "ffc3f09fb71119fc7f1ab56b641b75ff9a8894ae00efc8b44a8dad605b98013e"
+      "bytes": 9101,
+      "sha256": "28b30d08aa984cd0cc5512a62723d6b7ae15685c2d40d34b172aac34323d7c53"
     },
     {
       "path": "addons/rpg_time/editor/locales/pt_BR.json",
-      "bytes": 8977,
-      "sha256": "ebdaeb873aa9fafdadaac17d0022d6f9e309a958ecab5f75ca68463788d593ee"
+      "bytes": 9054,
+      "sha256": "3b7b948103189474f033a9d90db4a0c166717beeca3afedbfb601d925fa3c7f9"
+    },
+    {
+      "path": "addons/rpg_time/editor/locales/ru.json",
+      "bytes": 12242,
+      "sha256": "b3e742e4529d30660882ff2c72aac46e457b59b5f67f1bb21060a9d7a57b14cb"
     },
     {
       "path": "addons/rpg_time/editor/locales/tr.json",
-      "bytes": 9092,
-      "sha256": "7b24794d9a6435bc8064490c65811c7fdc12a1b57434cb5ae8c4cf333802d40d"
+      "bytes": 9167,
+      "sha256": "613357a9019fa6ce24db4ba9729c1531ddeae70f46faff09a8a916bf952f0f20"
     },
     {
       "path": "addons/rpg_time/editor/locales/uk.json",
-      "bytes": 12077,
-      "sha256": "ee2bb3139aca46b6c389e992b9fc6d307f2d5155b4452e611fee2ad1d3488e6a"
+      "bytes": 12182,
+      "sha256": "cc6c3778940f7050ef699b8d0bd061c8b5cfffdbd81b27729f20ed4dad498c9d"
+    },
+    {
+      "path": "addons/rpg_time/editor/locales/vi.json",
+      "bytes": 10174,
+      "sha256": "21558e55a11f336db51afe2a6a235d33bf2b1d7043037f3c54e9c306901b377a"
     },
     {
       "path": "addons/rpg_time/editor/locales/zh_CN.json",
-      "bytes": 8568,
-      "sha256": "e9bf194930e524f844a4942ed6cab1cf1a251dd87023e17f520cf887dc5f8a13"
+      "bytes": 8649,
+      "sha256": "39b7f2f571a45e46c9ff68dd16857ff13223e1d6c6955335d5d2c74041e922d7"
     },
     {
       "path": "addons/rpg_time/editor/locales/zh_TW.json",
-      "bytes": 8581,
-      "sha256": "05d2e82b9843c8023f91ae47e63f819df57eb2515f678d6505caedb0d3f83637"
+      "bytes": 8662,
+      "sha256": "5f9cfa897f7794da4848068a580e7fe259661e3c7af9e3260c94d6557ae9ea32"
     },
     {
       "path": "addons/rpg_time/editor/localization.gd",
-      "bytes": 3101,
-      "sha256": "f779f89f4e185ef31e5ced01e835c1bb4c959f306115983766163c4f270b0bbd"
+      "bytes": 3605,
+      "sha256": "7f2e56c8c273bc3d14477e3b4b4a8009f378dd9a5a4ddb0fcdb3c534ffbe79d4"
     },
     {
       "path": "addons/rpg_time/editor/localization.gd.uid",
@@ -316,7 +356,7 @@
     {
       "path": "addons/rpg_time/plugin.cfg",
       "bytes": 224,
-      "sha256": "abe60cbd676b5152f276eb977017e41e28ba0a60e413be2567742ab32d8eedf5"
+      "sha256": "f1c75714b80075bc1687d42279be7c3cbee9fd4b20decc7bf0c79ae7ecff272a"
     }
   ],
   "verification": "93 focused appearance checks,420 cross-product live UI checks, official editor import, source12-locale and native four-theme/large-text game captures. These do not claim physical display/input acceptance."
